@@ -1,0 +1,155 @@
+﻿namespace Presentation.View.Forms
+{
+    partial class Login
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            Piclogo = new PictureBox();
+            pnl1 = new Panel();
+            label1 = new Label();
+            kryptonContextMenu1 = new Krypton.Toolkit.KryptonContextMenu();
+            textBox1 = new TextBox();
+            this.pnlusuario = new Panel();
+            panel2 = new Panel();
+            picusiario = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)Piclogo).BeginInit();
+            pnl1.SuspendLayout();
+            this.pnlusuario.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picusiario).BeginInit();
+            SuspendLayout();
+            // 
+            // Piclogo
+            // 
+            Piclogo.BackColor = Color.Transparent;
+            Piclogo.Image = Properties.Resources.WhatsApp_Image_2026_04_12_at_3_33_47_PM_Photoroom;
+            Piclogo.Location = new Point(113, 37);
+            Piclogo.Name = "Piclogo";
+            Piclogo.Size = new Size(271, 268);
+            Piclogo.SizeMode = PictureBoxSizeMode.Zoom;
+            Piclogo.TabIndex = 0;
+            Piclogo.TabStop = false;
+            Piclogo.Click += Piclogo_Click;
+            // 
+            // pnl1
+            // 
+            pnl1.BackColor = Color.White;
+            pnl1.Controls.Add(panel2);
+            pnl1.Controls.Add(this.pnlusuario);
+            pnl1.Controls.Add(label1);
+            pnl1.Font = new Font("Segoe UI", 16F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            pnl1.Location = new Point(56, 339);
+            pnl1.Name = "pnl1";
+            pnl1.Size = new Size(388, 281);
+            pnl1.TabIndex = 1;
+            pnl1.Paint += panel1_Paint;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Cambria", 14F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(88, 21);
+            label1.Name = "label1";
+            label1.Size = new Size(207, 33);
+            label1.TabIndex = 0;
+            label1.Text = "Inicio De Sesión";
+            label1.Click += label1_Click;
+            // 
+            // textBox1
+            // 
+            textBox1.Dock = DockStyle.Bottom;
+            textBox1.Font = new Font("Cambria", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBox1.ForeColor = Color.Black;
+            textBox1.Location = new Point(48, 13);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(291, 29);
+            textBox1.TabIndex = 1;
+            textBox1.Text = "Usuario";
+            // 
+            // pnlusuario
+            // 
+            this.pnlusuario.BorderStyle = BorderStyle.FixedSingle;
+            this.pnlusuario.Controls.Add(textBox1);
+            this.pnlusuario.Controls.Add(picusiario);
+            this.pnlusuario.Location = new Point(25, 70);
+            this.pnlusuario.Name = "pnlusuario";
+            this.pnlusuario.Size = new Size(341, 44);
+            this.pnlusuario.TabIndex = 2;
+            // 
+            // panel2
+            // 
+            panel2.BorderStyle = BorderStyle.FixedSingle;
+            panel2.Location = new Point(25, 141);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(341, 44);
+            panel2.TabIndex = 3;
+            // 
+            // picusiario
+            // 
+            picusiario.BackColor = Color.Transparent;
+            picusiario.BackgroundImage = Properties.Resources.descargar__14__Photoroom;
+            picusiario.BackgroundImageLayout = ImageLayout.Zoom;
+            picusiario.Dock = DockStyle.Left;
+            picusiario.Location = new Point(0, 0);
+            picusiario.Name = "picusiario";
+            picusiario.Size = new Size(48, 42);
+            picusiario.TabIndex = 0;
+            picusiario.TabStop = false;
+            // 
+            // Login
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Black;
+            BackgroundImage = Properties.Resources.wallpaper;
+            ClientSize = new Size(505, 717);
+            Controls.Add(Piclogo);
+            Controls.Add(pnl1);
+            DoubleBuffered = true;
+            FormBorderStyle = FormBorderStyle.None;
+            Name = "Login";
+            Text = "Login";
+            ((System.ComponentModel.ISupportInitialize)Piclogo).EndInit();
+            pnl1.ResumeLayout(false);
+            pnl1.PerformLayout();
+            this.pnlusuario.ResumeLayout(false);
+            this.pnlusuario.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picusiario).EndInit();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private PictureBox Piclogo;
+        private Panel pnl1;
+        private Label label1;
+        private TextBox textBox1;
+        private Krypton.Toolkit.KryptonContextMenu kryptonContextMenu1;
+        private Panel panel2;
+        private PictureBox picusiario;
+    }
+}}

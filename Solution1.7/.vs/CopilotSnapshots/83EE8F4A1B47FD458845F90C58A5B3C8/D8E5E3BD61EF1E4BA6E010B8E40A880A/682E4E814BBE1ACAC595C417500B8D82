@@ -1,0 +1,181 @@
+﻿namespace Presentation.View.Forms
+{
+    partial class Login
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Login));
+            Piclogo = new PictureBox();
+            pnl1 = new Panel();
+            this.pnlContrasena = new Panel();
+            picContrasena = new PictureBox();
+            this.pnlUsuario = new Panel();
+            textUsuario = new TextBox();
+            this.picUsuario = new PictureBox();
+            label1 = new Label();
+            kryptonContextMenu1 = new Krypton.Toolkit.KryptonContextMenu();
+            ((System.ComponentModel.ISupportInitialize)Piclogo).BeginInit();
+            pnl1.SuspendLayout();
+            this.pnlContrasena.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picContrasena).BeginInit();
+            this.pnlUsuario.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)this.picUsuario).BeginInit();
+            SuspendLayout();
+            // 
+            // Piclogo
+            // 
+            Piclogo.BackColor = Color.Transparent;
+            Piclogo.Image = Properties.Resources.WhatsApp_Image_2026_04_12_at_3_33_47_PM_Photoroom;
+            Piclogo.Location = new Point(113, 37);
+            Piclogo.Name = "Piclogo";
+            Piclogo.Size = new Size(271, 268);
+            Piclogo.SizeMode = PictureBoxSizeMode.Zoom;
+            Piclogo.TabIndex = 0;
+            Piclogo.TabStop = false;
+            Piclogo.Click += Piclogo_Click;
+            // 
+            // pnl1
+            // 
+            pnl1.BackColor = Color.White;
+            pnl1.Controls.Add(this.pnlContrasena);
+            pnl1.Controls.Add(this.pnlUsuario);
+            pnl1.Controls.Add(label1);
+            pnl1.Font = new Font("Segoe UI", 16F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            pnl1.Location = new Point(56, 339);
+            pnl1.Name = "pnl1";
+            pnl1.Size = new Size(388, 281);
+            pnl1.TabIndex = 1;
+            pnl1.Paint += panel1_Paint;
+            // 
+            // pnlContrasena
+            // 
+            this.pnlContrasena.BackColor = Color.White;
+            this.pnlContrasena.BorderStyle = BorderStyle.FixedSingle;
+            this.pnlContrasena.Controls.Add(picContrasena);
+            this.pnlContrasena.Location = new Point(25, 141);
+            this.pnlContrasena.Name = "pnlContrasena";
+            this.pnlContrasena.Size = new Size(341, 44);
+            this.pnlContrasena.TabIndex = 3;
+            // 
+            // picContrasena
+            // 
+            picContrasena.BackColor = Color.Transparent;
+            picContrasena.BackgroundImage = (Image)resources.GetObject("picContrasena.BackgroundImage");
+            picContrasena.BackgroundImageLayout = ImageLayout.Zoom;
+            picContrasena.Dock = DockStyle.Left;
+            picContrasena.Location = new Point(0, 0);
+            picContrasena.Name = "picContrasena";
+            picContrasena.Size = new Size(48, 42);
+            picContrasena.SizeMode = PictureBoxSizeMode.Zoom;
+            picContrasena.TabIndex = 1;
+            picContrasena.TabStop = false;
+            // 
+            // pnlUsuario
+            // 
+            this.pnlUsuario.BackColor = Color.White;
+            this.pnlUsuario.BorderStyle = BorderStyle.FixedSingle;
+            this.pnlUsuario.Controls.Add(textUsuario);
+            this.pnlUsuario.Controls.Add(this.picUsuario);
+            this.pnlUsuario.Location = new Point(25, 70);
+            this.pnlUsuario.Name = "pnlUsuario";
+            this.pnlUsuario.Size = new Size(341, 44);
+            this.pnlUsuario.TabIndex = 2;
+            // 
+            // textUsuario
+            // 
+            textUsuario.BackColor = Color.White;
+            textUsuario.BorderStyle = BorderStyle.None;
+            textUsuario.Font = new Font("Tahoma", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textUsuario.ForeColor = Color.DimGray;
+            textUsuario.Location = new Point(48, 12);
+            textUsuario.Name = "textUsuario";
+            textUsuario.Size = new Size(291, 25);
+            textUsuario.TabIndex = 1;
+            textUsuario.Text = "Usuario";
+            textUsuario.TextChanged += textBox1_TextChanged;
+            // 
+            // picUsuario
+            // 
+            this.picUsuario.BackColor = Color.Transparent;
+            this.picUsuario.BackgroundImage = (Image)resources.GetObject("picUsuario.BackgroundImage");
+            this.picUsuario.BackgroundImageLayout = ImageLayout.Zoom;
+            this.picUsuario.Dock = DockStyle.Left;
+            this.picUsuario.Location = new Point(0, 0);
+            this.picUsuario.Name = "picUsuario";
+            this.picUsuario.Size = new Size(48, 42);
+            this.picUsuario.TabIndex = 0;
+            this.picUsuario.TabStop = false;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Cambria", 14F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(88, 21);
+            label1.Name = "label1";
+            label1.Size = new Size(207, 33);
+            label1.TabIndex = 0;
+            label1.Text = "Inicio De Sesión";
+            label1.Click += label1_Click;
+            // 
+            // Login
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Black;
+            BackgroundImage = Properties.Resources.wallpaper;
+            ClientSize = new Size(505, 717);
+            Controls.Add(Piclogo);
+            Controls.Add(pnl1);
+            DoubleBuffered = true;
+            FormBorderStyle = FormBorderStyle.None;
+            Name = "Login";
+            Text = "Login";
+            ((System.ComponentModel.ISupportInitialize)Piclogo).EndInit();
+            pnl1.ResumeLayout(false);
+            pnl1.PerformLayout();
+            this.pnlContrasena.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)picContrasena).EndInit();
+            this.pnlUsuario.ResumeLayout(false);
+            this.pnlUsuario.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)this.picUsuario).EndInit();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private PictureBox Piclogo;
+        private Panel pnl1;
+        private Panel pnlContrasena;
+        private Panel pnlUsuario;
+        private Label label1;
+        private TextBox textUsuario;
+        private Krypton.Toolkit.KryptonContextMenu kryptonContextMenu1;
+        private PictureBox picUsuario;
+        private PictureBox picContrasena;
+    }
+}

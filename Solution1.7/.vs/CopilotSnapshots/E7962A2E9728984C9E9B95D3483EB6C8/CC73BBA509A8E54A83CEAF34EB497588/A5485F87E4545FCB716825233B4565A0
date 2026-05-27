@@ -1,0 +1,39 @@
+﻿using System.Windows.Forms;
+using System.Drawing;
+
+namespace Presentation.View.Forms
+{
+    public partial class Login : Form
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            this.SuspendLayout();
+            // 
+            // Login
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Name = "Login";
+            this.Text = "Login";
+            this.ResumeLayout(false);
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+            // Dejar vacío si no necesita pintura personalizada.
+        }
+    }
+}

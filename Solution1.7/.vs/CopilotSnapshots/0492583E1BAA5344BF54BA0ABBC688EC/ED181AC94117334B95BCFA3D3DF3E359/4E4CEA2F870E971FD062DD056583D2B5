@@ -1,0 +1,48 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+using Presentation.View.Interfaces;
+using logic;
+
+namespace Presentation.Presenter
+{
+    internal class LoginPresenter
+    {
+        private IloginView _View;
+        private L_pruebaconexionDB _Logica = new L_pruebaconexionDB();
+
+        public LoginPresenter(IloginView View, L_pruebaconexionDB Logica)
+        {
+            _View = View;
+            _View.Cerrar += Cerrar_Accion;
+            _View.ArrastrarFormulario += ArrastrarFormulario_Accion;
+            _View.IniciarSesion += IniciarSesion_Accion;
+            _View.MostrarContraseña += MostrarContraseña_Accion;
+            _View.RecuperarContraseña += RecuperarCuenta_Accion;
+        }
+
+        private void RecuperarCuenta_Accion(object? sender, EventArgs e)
+        {
+            _View.MostrarVentanaEmergente("Equipo de Desarrollo","Material de soporte informa que este equipo esta en desarrollo");
+        }
+
+        private void MostrarContraseña_Accion(object? sender, EventArgs e)
+        {
+            
+        }
+
+        private void IniciarSesion_Accion(object? sender, EventArgs e)
+        {
+            string resultado = _Logica.ProbarConexion();
+        }
+
+        private void ArrastrarFormulario_Accion(object? sender, EventArgs e)
+        {
+            _View.MoverFormulario();
+        }
+        private void Cerrar_Accion(object? sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+    }
+}

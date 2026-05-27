@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "zwlTrH4E7Bc=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\Presentation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Teran23\\.nuget\\packages\\krypton.toolkit\\100.26.1.19\\krypton.toolkit.100.26.1.19.nupkg.sha512",
+    "C:\\Users\\Teran23\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Teran23\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Teran23\\.nuget\\packages\\mysqlconnector\\2.5.0\\mysqlconnector.2.5.0.nupkg.sha512",
+    "C:\\Users\\Teran23\\.nuget\\packages\\realtaiizor\\3.8.1.8\\realtaiizor.3.8.1.8.nupkg.sha512"
+  ],
+  "logs": []
+}

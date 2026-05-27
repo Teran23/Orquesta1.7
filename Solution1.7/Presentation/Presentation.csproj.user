@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="View\Controls\LineaComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="View\Controls\ModernPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="View\Forms\CambiarContraseña.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Forms\FormAlumnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Forms\FormDocente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Forms\FrmMantenimientoInstrumento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Forms\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Forms\MenuPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Forms\RecuperarContraseña.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\UserControls\Alumnos.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="View\UserControls\FrmInstrumentos.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="View\UserControls\Inicio.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="View\UserControls\NominaFIAN.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

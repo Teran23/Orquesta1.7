@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8E2E54-CA0B-F6F5-0102-F79722AD1421}|Data\\Data.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\data\\d_conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8E2E54-CA0B-F6F5-0102-F79722AD1421}|Data\\Data.csproj|solutionrelative:data\\d_conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\presentation\\view\\forms\\formalumnos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|solutionrelative:presentation\\view\\forms\\formalumnos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\presentation\\view\\forms\\formalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|solutionrelative:presentation\\view\\forms\\formalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\presentation\\presenter\\alumnospresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presenter\\alumnospresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8E2E54-CA0B-F6F5-0102-F79722AD1421}|Data\\Data.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\data\\d_instrumentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8E2E54-CA0B-F6F5-0102-F79722AD1421}|Data\\Data.csproj|solutionrelative:data\\d_instrumentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8E2E54-CA0B-F6F5-0102-F79722AD1421}|Data\\Data.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\data\\d_alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8E2E54-CA0B-F6F5-0102-F79722AD1421}|Data\\Data.csproj|solutionrelative:data\\d_alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C823C04-518D-7F5D-DC1B-2C502C583C95}|Logic\\Logic.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\logic\\l_alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C823C04-518D-7F5D-DC1B-2C502C583C95}|Logic\\Logic.csproj|solutionrelative:logic\\l_alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\presentation\\view\\forms\\formalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|solutionrelative:presentation\\view\\forms\\formalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\presentation\\presenter\\cambiarcontrase\u00F1apresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BB4B99-E4DB-8D6F-9A99-39E9DFD5E68A}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presenter\\cambiarcontrase\u00F1apresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE3BD9-A587-35A9-17E0-3C34D2A57441}|Entities\\Entities.csproj|c:\\users\\teran23\\documents\\c#\\orquesta1.7\\solution1.7\\entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE3BD9-A587-35A9-17E0-3C34D2A57441}|Entities\\Entities.csproj|solutionrelative:entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "D_conexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Data\\D_conexionDB.cs",
+              "RelativeDocumentMoniker": "Data\\D_conexionDB.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Data\\D_conexionDB.cs",
+              "RelativeToolTip": "Data\\D_conexionDB.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T02:42:12.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "D_Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Data\\D_Alumno.cs",
+              "RelativeDocumentMoniker": "Data\\D_Alumno.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Data\\D_Alumno.cs",
+              "RelativeToolTip": "Data\\D_Alumno.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwG4AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T13:06:32.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AlumnosPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\Presenter\\AlumnosPresenter.cs",
+              "RelativeDocumentMoniker": "Presentation\\Presenter\\AlumnosPresenter.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\Presenter\\AlumnosPresenter.cs",
+              "RelativeToolTip": "Presentation\\Presenter\\AlumnosPresenter.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:15:10.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormAlumnos.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\View\\Forms\\FormAlumnos.Designer.cs",
+              "RelativeDocumentMoniker": "Presentation\\View\\Forms\\FormAlumnos.Designer.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\View\\Forms\\FormAlumnos.Designer.cs",
+              "RelativeToolTip": "Presentation\\View\\Forms\\FormAlumnos.Designer.cs",
+              "ViewState": "AgIAACgCAAAAAAAAAAAQwBAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T14:15:16.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormAlumnos.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\View\\Forms\\FormAlumnos.cs",
+              "RelativeDocumentMoniker": "Presentation\\View\\Forms\\FormAlumnos.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\View\\Forms\\FormAlumnos.cs",
+              "RelativeToolTip": "Presentation\\View\\Forms\\FormAlumnos.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T14:15:27.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormAlumnos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\View\\Forms\\FormAlumnos.cs",
+              "RelativeDocumentMoniker": "Presentation\\View\\Forms\\FormAlumnos.cs",
+              "ToolTip": "C:\\Users\\ilanj\\Downloads\\Orquesta1.5\\Orquesta1.6\\Solution1.6\\Presentation\\View\\Forms\\FormAlumnos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\ilanj\\Downloads\\Orquesta1.5\\Orquesta1.6\\Solution1.6\\Presentation\\View\\Forms\\FormAlumnos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T14:15:11.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "D_Instrumentos.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Data\\D_Instrumentos.cs",
+              "RelativeDocumentMoniker": "Data\\D_Instrumentos.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Data\\D_Instrumentos.cs",
+              "RelativeToolTip": "Data\\D_Instrumentos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T18:06:20.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "L_Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Logic\\L_Alumno.cs",
+              "RelativeDocumentMoniker": "Logic\\L_Alumno.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Logic\\L_Alumno.cs",
+              "RelativeToolTip": "Logic\\L_Alumno.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:30:18.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CambiarContrase\u00F1aPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\Presenter\\CambiarContrase\u00F1aPresenter.cs",
+              "RelativeDocumentMoniker": "Presentation\\Presenter\\CambiarContrase\u00F1aPresenter.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Presentation\\Presenter\\CambiarContrase\u00F1aPresenter.cs",
+              "RelativeToolTip": "Presentation\\Presenter\\CambiarContrase\u00F1aPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T13:21:42.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Entities\\Alumno.cs",
+              "RelativeDocumentMoniker": "Entities\\Alumno.cs",
+              "ToolTip": "C:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Entities\\Alumno.cs",
+              "RelativeToolTip": "Entities\\Alumno.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T13:05:07.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

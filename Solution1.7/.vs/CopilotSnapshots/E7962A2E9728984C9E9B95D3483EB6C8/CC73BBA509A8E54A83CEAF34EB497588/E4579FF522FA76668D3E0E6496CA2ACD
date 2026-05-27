@@ -1,0 +1,13 @@
+﻿using System.Windows.Forms;
+using System.Drawing;
+
+namespace Presentation.View.Forms
+{
+    public partial class Login : Form
+    {
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+            // Dejar vacío si no necesita pintura personalizada.
+        }
+    }
+}

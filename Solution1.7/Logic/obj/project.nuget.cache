@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "8cFGKLyuRNY=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\Teran23\\Documents\\C#\\Orquesta1.7\\Solution1.7\\Logic\\Logic.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Teran23\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Teran23\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Teran23\\.nuget\\packages\\mysqlconnector\\2.5.0\\mysqlconnector.2.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
